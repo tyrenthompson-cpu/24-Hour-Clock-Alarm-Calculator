@@ -92,5 +92,5 @@ Next on my list: Writing a comprehensive guide on **scalable architecture for mo
 ---
 
 Feel free to explore my GitHub and reach out to collaborate or discuss opportunities!  
-📧 **Email**: tyren.thompson@csuglobal.edu 
+📧 **Email**: tyren.thompson@csuglobal.edu |
 [Portfolio](https://github.com/tyrenthompson-cpu) | [LinkedIn](https://linkedin.com/in/tyrenthompson)
